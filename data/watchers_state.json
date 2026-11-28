@@ -41,7 +41,9 @@
   "signoz-mcp-server": [],
   "Stretch32K": [],
   "supabase": [],
-  "Ternary1B": [],
+  "Ternary1B": [
+    "drkostas"
+  ],
   "ToolSure": [],
   "trl": [],
   "TrueNorth": [],
