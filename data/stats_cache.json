@@ -498,17 +498,17 @@
   {
     "month": "2026-11",
     "commits": 384,
-    "prs": 17,
+    "prs": 18,
     "reviews": 5,
-    "issues": 3,
+    "issues": 4,
     "restricted": 0
   },
   {
     "month": "2026-12",
-    "commits": 0,
-    "prs": 0,
+    "commits": 2,
+    "prs": 1,
     "reviews": 0,
-    "issues": 0,
+    "issues": 1,
     "restricted": 0
   }
 ]
