@@ -1,6 +1,16 @@
 [
   {
     "repo": "TradingAI",
+    "commits": 45,
+    "private": true
+  },
+  {
+    "repo": "FaultLine",
+    "commits": 6,
+    "private": false
+  },
+  {
+    "repo": "Arundhati",
     "commits": 2,
     "private": true
   }
