@@ -4493,6 +4493,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "oceanai_website": {
@@ -6289,6 +6293,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "PocketLLM-backend": {
@@ -6733,6 +6741,10 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
       "count": 0,
       "uniques": 0
     }
@@ -9167,6 +9179,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "TrueNorth": {
@@ -9613,6 +9629,10 @@
     "2026-12-02": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-03": {
+      "count": 1,
+      "uniques": 1
     }
   },
   "truenorth-framework.github.io": {
@@ -11397,6 +11417,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "anacodic-agentic-cookbook": {
@@ -11725,6 +11749,10 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
       "count": 0,
       "uniques": 0
     }
@@ -13585,6 +13613,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "FaultLine": {
@@ -14965,6 +14997,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "mcp": {
@@ -15353,6 +15389,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "signoz-mcp-server": {
@@ -15445,6 +15485,10 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
       "count": 0,
       "uniques": 0
     }
@@ -15639,6 +15683,10 @@
     "2026-12-02": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
     }
   },
   "unsloth": {
@@ -15821,6 +15869,10 @@
       "uniques": 0
     },
     "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
       "count": 0,
       "uniques": 0
     }
