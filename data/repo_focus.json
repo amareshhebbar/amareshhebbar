@@ -10,6 +10,11 @@
     "private": false
   },
   {
+    "repo": "fitness-backend",
+    "commits": 3,
+    "private": true
+  },
+  {
     "repo": "Arundhati",
     "commits": 2,
     "private": true
