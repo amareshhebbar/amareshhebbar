@@ -5,6 +5,11 @@
     "private": true
   },
   {
+    "repo": "fitness-frontend",
+    "commits": 21,
+    "private": true
+  },
+  {
     "repo": "FaultLine",
     "commits": 6,
     "private": false
