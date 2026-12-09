@@ -6,18 +6,18 @@
   },
   {
     "repo": "fitness-frontend",
-    "commits": 21,
+    "commits": 24,
+    "private": true
+  },
+  {
+    "repo": "fitness-backend",
+    "commits": 6,
     "private": true
   },
   {
     "repo": "FaultLine",
     "commits": 6,
     "private": false
-  },
-  {
-    "repo": "fitness-backend",
-    "commits": 4,
-    "private": true
   },
   {
     "repo": "Arundhati",
