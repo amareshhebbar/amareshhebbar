@@ -6,17 +6,22 @@
   },
   {
     "repo": "fitness-frontend",
-    "commits": 24,
+    "commits": 25,
     "private": true
   },
   {
     "repo": "fitness-backend",
-    "commits": 6,
+    "commits": 7,
     "private": true
   },
   {
     "repo": "FaultLine",
     "commits": 6,
+    "private": false
+  },
+  {
+    "repo": "pal",
+    "commits": 2,
     "private": false
   },
   {
