@@ -1,12 +1,12 @@
 {
   "today": {
-    "date": "2026-12-14",
-    "commits": 3,
-    "prs": 1
+    "date": "2026-12-15",
+    "commits": 2,
+    "prs": 0
   },
   "yesterday": {
-    "date": "2026-12-13",
-    "commits": 3,
+    "date": "2026-12-14",
+    "commits": 5,
     "prs": 1
   }
 }
