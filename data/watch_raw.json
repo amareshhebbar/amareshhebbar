@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T14:16:51.180037+00:00",
+  "timestamp": "2026-12-16T05:49:00.218848+00:00",
   "repos": {
     "AgentKit": {
       "watchers": [],
@@ -86,16 +86,6 @@
       "views_uniques_total": 0,
       "views_daily": [
         {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
           "uniques": 0
@@ -152,6 +142,16 @@
         },
         {
           "timestamp": "2026-12-13T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -944,16 +944,6 @@
       "views_uniques_total": 0,
       "views_daily": [
         {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
           "uniques": 0
@@ -1010,6 +1000,16 @@
         },
         {
           "timestamp": "2026-12-13T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -1876,19 +1876,9 @@
     "optics-framework": {
       "watchers": [],
       "traffic_ok": true,
-      "views_count_total": 6,
+      "views_count_total": 3,
       "views_uniques_total": 2,
       "views_daily": [
-        {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 3,
-          "uniques": 1
-        },
         {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 2,
@@ -1948,6 +1938,16 @@
           "timestamp": "2026-12-13T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
@@ -1957,16 +1957,6 @@
       "views_count_total": 6,
       "views_uniques_total": 1,
       "views_daily": [
-        {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
         {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
@@ -2024,6 +2014,16 @@
         },
         {
           "timestamp": "2026-12-13T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -3050,16 +3050,6 @@
       "views_uniques_total": 0,
       "views_daily": [
         {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
           "uniques": 0
@@ -3116,6 +3106,16 @@
         },
         {
           "timestamp": "2026-12-13T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -3284,16 +3284,6 @@
       "views_uniques_total": 0,
       "views_daily": [
         {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
           "uniques": 0
@@ -3350,6 +3340,16 @@
         },
         {
           "timestamp": "2026-12-13T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
           "count": 0,
           "uniques": 0
         }
@@ -3596,16 +3596,6 @@
       "views_uniques_total": 0,
       "views_daily": [
         {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 0,
-          "uniques": 0
-        },
-        {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 0,
           "uniques": 0
@@ -3664,25 +3654,25 @@
           "timestamp": "2026-12-13T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 0,
+          "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ]
     },
     "TrueNorth": {
       "watchers": [],
       "traffic_ok": true,
-      "views_count_total": 17,
-      "views_uniques_total": 12,
+      "views_count_total": 16,
+      "views_uniques_total": 10,
       "views_daily": [
-        {
-          "timestamp": "2026-11-30T00:00:00Z",
-          "count": 2,
-          "uniques": 2
-        },
-        {
-          "timestamp": "2026-12-01T00:00:00Z",
-          "count": 1,
-          "uniques": 1
-        },
         {
           "timestamp": "2026-12-02T00:00:00Z",
           "count": 2,
@@ -3742,6 +3732,16 @@
           "timestamp": "2026-12-13T00:00:00Z",
           "count": 2,
           "uniques": 2
+        },
+        {
+          "timestamp": "2026-12-14T00:00:00Z",
+          "count": 1,
+          "uniques": 1
+        },
+        {
+          "timestamp": "2026-12-15T00:00:00Z",
+          "count": 1,
+          "uniques": 1
         }
       ]
     },
